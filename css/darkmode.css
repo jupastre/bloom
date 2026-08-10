@@ -1,0 +1,1053 @@
+/* ============================================
+   BLOOM — Dark Mode Theme (Plum Version)
+   ============================================ */
+
+body.a11y-dark-mode {
+  --dm-bg: #1c1622;
+  --dm-surface: #261c2f;
+  --dm-surface-soft: #2a1f33;
+  --dm-card: #35273f;
+  --dm-card-alt: #3f2d48;
+  --dm-footer: #17121d;
+
+  --dm-text: #f6f2f5;
+  --dm-text-soft: #e9dde5;
+  --dm-text-muted: #d6c7d2;
+  --dm-heading: #ffffff;
+
+  --dm-link: var(--accent-rose);
+  --dm-link-hover: var(--accent-blush);
+  --dm-focus: var(--accent-blush-light);
+
+  --dm-border: rgba(255, 255, 255, 0.1);
+  --dm-border-strong: rgba(255, 255, 255, 0.2);
+
+  background-color: var(--dm-bg) !important;
+  color: var(--dm-text) !important;
+}
+
+/* ============================================
+   Typography
+   ============================================ */
+
+body.a11y-dark-mode :is(h1, h2, h3, h4, h5, h6),
+body.a11y-dark-mode strong,
+body.a11y-dark-mode #partner-form-success h3,
+body.a11y-dark-mode .contact-info-card h4 {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode
+  :is(
+    p,
+    li,
+    label,
+    .hero-subtitle,
+    .section-desc,
+    .stat-label,
+    .program-meta span,
+    .text-plum,
+    .feature-list li span:last-child
+  ) {
+  color: var(--dm-text-soft) !important;
+}
+
+body.a11y-dark-mode a {
+  color: var(--dm-link) !important;
+}
+
+body.a11y-dark-mode a:hover {
+  color: var(--dm-link-hover) !important;
+}
+
+body.a11y-dark-mode .navbar-brand span,
+body.a11y-dark-mode .stat-number {
+  color: var(--accent-blush-light) !important;
+}
+
+body.a11y-dark-mode .program-meta span,
+body.a11y-dark-mode #opp-results-count {
+  color: var(--dm-text-muted) !important;
+}
+
+/* ============================================
+   Backgrounds and Sections
+   ============================================ */
+
+body.a11y-dark-mode .bg-ivory {
+  background: var(--dm-bg) !important;
+}
+
+body.a11y-dark-mode :is(.bg-cream, .bg-warm-white) {
+  background-color: var(--dm-surface-soft) !important;
+}
+
+body.a11y-dark-mode :is(.hero-section, .page-hero) {
+  background: linear-gradient(135deg, #1c1622, #2f2238, #3f2d48) !important;
+}
+
+body.a11y-dark-mode .bg-deep-plum {
+  background: linear-gradient(
+    180deg,
+    #1c1622 0%,
+    #2a1f33 25%,
+    #35273f 50%,
+    #2a1f33 75%,
+    #1c1622 100%
+  ) !important;
+}
+
+body.a11y-dark-mode hr {
+  border-color: var(--dm-border-strong) !important;
+  opacity: 1;
+}
+
+/* ============================================
+   Cards and Surfaces
+   ============================================ */
+
+body.a11y-dark-mode :is(.card-bloom, .program-card, .opportunity-card) {
+  background: var(--dm-card) !important;
+  border-color: var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode .testimonial-card {
+  border-color: var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode .card-bloom strong.text-plum {
+  color: var(--dm-focus) !important;
+}
+
+body.a11y-dark-mode .contact-info-card {
+  background: var(--dm-surface) !important;
+  border-color: var(--dm-border) !important;
+}
+
+body.a11y-dark-mode .contact-address {
+  color: var(--dm-link) !important;
+}
+
+body.a11y-dark-mode .opp-search-filter,
+body.a11y-dark-mode .form-success-message {
+  background: var(--dm-card-alt) !important;
+  border-color: var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode .form-success-message {
+  color: var(--dm-text-soft) !important;
+}
+
+body.a11y-dark-mode .logo-card {
+  background: #ffffff !important;
+  border-color: var(--dm-border-strong) !important;
+}
+
+/* ============================================
+   Navigation
+   ============================================ */
+
+body.a11y-dark-mode .navbar-bloom {
+  background-color: var(--dm-surface) !important;
+}
+
+body.a11y-dark-mode .navbar-bloom .nav-link {
+  color: var(--dm-text) !important;
+}
+
+body.a11y-dark-mode .navbar-bloom .nav-link:hover {
+  background: rgba(212, 165, 172, 0.1) !important;
+  color: #ffffff !important;
+}
+
+body.a11y-dark-mode .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23ffffff' stroke-width='2.5' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+/* ============================================
+   Buttons
+   ============================================ */
+
+body.a11y-dark-mode .btn-bloom-primary {
+  background-color: var(--cta-primary) !important;
+  color: #ffffff !important;
+}
+
+body.a11y-dark-mode .btn-bloom-primary:hover {
+  background-color: var(--cta-primary-hover) !important;
+}
+
+body.a11y-dark-mode .btn-bloom-primary:disabled {
+  background: var(--dm-border-strong) !important;
+  color: var(--dm-text-muted) !important;
+  cursor: not-allowed;
+}
+
+body.a11y-dark-mode .btn-bloom-light {
+  background-color: var(--accent-rose) !important;
+  color: var(--deep-plum) !important;
+  border: 2px solid var(--accent-rose) !important;
+}
+
+body.a11y-dark-mode .btn-bloom-outline {
+  border: 2px solid var(--dm-focus) !important;
+  color: var(--dm-focus) !important;
+}
+
+body.a11y-dark-mode .btn-bloom-outline:hover,
+body.a11y-dark-mode .cta-outline-light:hover,
+body.a11y-dark-mode .cta-outline-light:focus-visible {
+  background: var(--dm-focus) !important;
+  color: #2a1830 !important;
+  border-color: var(--dm-focus) !important;
+}
+
+body.a11y-dark-mode .cta-banner .btn-bloom-light:hover {
+  background-color: var(--cta-primary) !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-medium);
+}
+
+body.a11y-dark-mode .cta-outline-light {
+  color: var(--dm-text) !important;
+  border-color: var(--dm-border-strong) !important;
+}
+
+/* ============================================
+   Forms and Inputs
+   ============================================ */
+
+body.a11y-dark-mode :is(.form-control, .form-select),
+body.a11y-dark-mode .newsletter-inline .input-group .form-control {
+  background: var(--dm-surface) !important;
+  color: var(--dm-text) !important;
+  border-color: var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode .opp-search-filter .form-control,
+body.a11y-dark-mode .opp-search-filter .form-control::placeholder,
+body.a11y-dark-mode .form-control::placeholder,
+body.a11y-dark-mode textarea::placeholder {
+  color: var(--dm-text-muted) !important;
+  opacity: 1;
+}
+
+body.a11y-dark-mode .form-error-message {
+  background: rgba(255, 180, 180, 0.12) !important;
+  border-color: #ffb4b4 !important;
+  color: #ffdede !important;
+}
+
+body.a11y-dark-mode .invalid-feedback {
+  color: #ffb4b4 !important;
+}
+
+/* Checkbox */
+body.a11y-dark-mode .form-check-input {
+  width: 18px;
+  height: 18px;
+  background-color: transparent !important;
+  border: 2px solid var(--dm-border-strong) !important;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+body.a11y-dark-mode .form-check-input:checked {
+  background-color: var(--cta-primary) !important;
+  border-color: var(--cta-primary) !important;
+  box-shadow: 0 0 0 2px rgba(212, 165, 172, 0.25);
+}
+
+body.a11y-dark-mode .form-check-input:hover {
+  border-color: var(--cta-primary) !important;
+}
+
+body.a11y-dark-mode .form-check-input:focus {
+  outline: 3px solid var(--dm-focus) !important;
+  outline-offset: 2px;
+  box-shadow: none !important;
+}
+
+/* ============================================
+   Footer and Newsletter
+   ============================================ */
+
+body.a11y-dark-mode .footer-bloom {
+  background-color: var(--dm-footer) !important;
+}
+
+body.a11y-dark-mode .footer-bloom :is(p, a) {
+  color: var(--dm-text-soft) !important;
+}
+
+body.a11y-dark-mode .newsletter-inline {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid var(--dm-border) !important;
+}
+
+body.a11y-dark-mode .newsletter-success {
+  color: var(--dm-text-soft) !important;
+}
+
+/* ============================================
+   Icons and Decorative Elements
+   ============================================ */
+
+body.a11y-dark-mode
+  :is(.about-values .value-icon, .card-icon, .contact-info-icon) {
+  background: var(--accent-blush-light) !important;
+  color: var(--deep-plum) !important;
+  -webkit-text-fill-color: var(--deep-plum) !important;
+  border: none !important;
+}
+
+body.a11y-dark-mode .material-symbols-outlined {
+  color: inherit !important;
+}
+
+/* ============================================
+   Timeline / Journey Section
+   ============================================ */
+
+body.a11y-dark-mode .timeline-line {
+  background: var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode .timeline-dot,
+body.a11y-dark-mode .timeline-item.active .timeline-dot {
+  background: var(--dm-focus) !important;
+  outline-color: var(--dm-bg) !important;
+}
+
+body.a11y-dark-mode .timeline-dot {
+  opacity: 0.8;
+}
+
+body.a11y-dark-mode .timeline-year {
+  color: var(--dm-focus) !important;
+}
+
+body.a11y-dark-mode .timeline-item:not(.active) {
+  opacity: 0.65;
+}
+
+body.a11y-dark-mode .timeline-item:not(.active) :is(h3, p, .timeline-year) {
+  color: var(--dm-text-muted) !important;
+}
+
+/* ============================================
+   Opportunity Cards, Badges and Filters
+   ============================================ */
+
+body.a11y-dark-mode .program-badge {
+  background: var(--dm-focus) !important;
+  color: #2a1830 !important;
+  border: 1px solid var(--dm-focus) !important;
+}
+
+body.a11y-dark-mode .filter-btn {
+  background: var(--dm-surface) !important;
+  color: var(--dm-text-soft) !important;
+  border-color: var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode .filter-btn:hover,
+body.a11y-dark-mode .filter-btn:focus-visible,
+body.a11y-dark-mode .filter-btn.active {
+  background: var(--dm-focus) !important;
+  color: #2a1830 !important;
+  border-color: var(--dm-focus) !important;
+}
+
+body.a11y-dark-mode .opportunity-card .opp-tag {
+  background: var(--dm-card-alt) !important;
+  color: var(--dm-text-soft) !important;
+  border: 1px solid var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode .opp-type {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--dm-text-soft);
+  border: 1px solid var(--dm-border-strong);
+}
+
+body.a11y-dark-mode .opp-type-career {
+  background: rgba(212, 165, 172, 0.15);
+  color: var(--accent-blush-light);
+  border-color: rgba(212, 165, 172, 0.4);
+}
+
+body.a11y-dark-mode .opp-type-freelance {
+  background: rgba(180, 200, 255, 0.15);
+  color: #c9d8ff;
+  border-color: rgba(180, 200, 255, 0.4);
+}
+
+body.a11y-dark-mode .opp-type-mentorship {
+  background: rgba(180, 255, 210, 0.15);
+  color: #bfffd6;
+  border-color: rgba(180, 255, 210, 0.4);
+}
+
+body.a11y-dark-mode .opp-type-volunteer {
+  background: rgba(255, 220, 180, 0.15);
+  color: #ffe0b3;
+  border-color: rgba(255, 220, 180, 0.4);
+}
+
+/* ============================================
+   Contact / Partner Cards
+   ============================================ */
+
+body.a11y-dark-mode a.contact-info-card {
+  color: var(--dm-text-soft) !important;
+}
+
+body.a11y-dark-mode a.contact-info-card:hover,
+body.a11y-dark-mode a.contact-info-card:focus-visible {
+  background: var(--dm-card-alt) !important;
+  outline: 3px solid var(--dm-focus) !important;
+  outline-offset: 3px !important;
+}
+
+/* ============================================
+   Accessibility and Focus States
+   ============================================ */
+
+body.a11y-dark-mode .btn-bloom-light:focus,
+body.a11y-dark-mode .btn-bloom-light:focus-visible {
+  background-color: var(--deep-plum) !important;
+  color: var(--dm-focus) !important;
+  border: 2px solid var(--dm-focus) !important;
+  outline: 3px solid var(--dm-focus) !important;
+  outline-offset: 3px !important;
+  box-shadow: none !important;
+}
+
+body.a11y-dark-mode .btn-bloom-primary:focus,
+body.a11y-dark-mode .btn-bloom-primary:focus-visible {
+  background-color: var(--dm-focus) !important;
+  color: #2a1830 !important;
+  border-color: var(--dm-focus) !important;
+  outline: 3px solid var(--dm-focus) !important;
+  outline-offset: 3px !important;
+  box-shadow: none !important;
+}
+
+body.a11y-dark-mode :is(.btn-bloom-outline, .navbar-bloom .nav-link):focus,
+body.a11y-dark-mode
+  :is(.btn-bloom-outline, .navbar-bloom .nav-link):focus-visible {
+  outline: 3px solid var(--dm-focus) !important;
+  outline-offset: 3px !important;
+  color: var(--dm-focus) !important;
+  border-color: var(--dm-focus) !important;
+  box-shadow: none !important;
+}
+
+/* ============================================
+   BLOOM COMPASS — DARK MODE
+   ============================================ */
+
+/* ---------- Compass page background ---------- */
+
+body.a11y-dark-mode .compass-page-hero {
+  background: linear-gradient(
+    135deg,
+    var(--dm-bg) 0%,
+    var(--dm-surface) 55%,
+    var(--dm-card-alt) 100%
+  ) !important;
+}
+
+body.a11y-dark-mode #compassWorkspace {
+  background: var(--dm-bg) !important;
+}
+
+
+/* ---------- Hero typography ---------- */
+
+body.a11y-dark-mode .compass-page-hero h1,
+body.a11y-dark-mode .compass-preview-card h2 {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode .compass-page-hero .hero-subtitle {
+  color: var(--dm-text-soft) !important;
+}
+
+body.a11y-dark-mode .compass-page-hero .section-label,
+body.a11y-dark-mode .compass-preview-card .section-label {
+  color: var(--dm-focus) !important;
+}
+
+
+/* ---------- Hero pills ---------- */
+
+body.a11y-dark-mode .compass-benefits .opp-tag {
+  background: transparent !important;
+  color: var(--dm-text-soft) !important;
+  border: none !important;
+}
+
+/* ---------- Hero preview card ---------- */
+
+body.a11y-dark-mode .compass-preview-card {
+  background: var(--dm-card) !important;
+  border: 1px solid var(--dm-border-strong) !important;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.25) !important;
+}
+
+body.a11y-dark-mode .preview-skill > div:first-child {
+  color: var(--dm-text-soft) !important;
+}
+
+body.a11y-dark-mode .preview-skill strong {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode .preview-track {
+  background: var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode .preview-track span {
+  background: linear-gradient(
+    90deg,
+    var(--accent-rose),
+    var(--dm-focus)
+  ) !important;
+}
+
+
+/* ---------- Top match inside preview ---------- */
+
+body.a11y-dark-mode .preview-match {
+  background: var(--dm-surface) !important;
+  border: 1px solid var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode .preview-match span {
+  color: var(--dm-text-muted) !important;
+}
+
+body.a11y-dark-mode .preview-match strong {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode .preview-match b {
+  color: var(--dm-focus) !important;
+}
+
+
+/* ---------- Main assessment card ---------- */
+
+body.a11y-dark-mode .compass-shell {
+  background: var(--dm-card) !important;
+  border-color: var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode .compass-topbar {
+  border-bottom-color: var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode .compass-topbar h2 {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode .compass-progress-copy {
+  color: var(--dm-text-muted) !important;
+}
+
+body.a11y-dark-mode .compass-progress {
+  background: var(--dm-border-strong) !important;
+}
+
+
+/* ---------- Questions ---------- */
+
+body.a11y-dark-mode .compass-question-number {
+  color: var(--dm-focus) !important;
+}
+
+body.a11y-dark-mode .compass-question h3 {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode .compass-question > p {
+  color: var(--dm-text-soft) !important;
+}
+
+
+/* ---------- Answer cards ---------- */
+
+body.a11y-dark-mode .compass-option label {
+  background: var(--dm-surface) !important;
+  border-color: var(--dm-border-strong) !important;
+  color: var(--dm-text-soft) !important;
+}
+
+body.a11y-dark-mode .compass-option label:hover {
+  background: var(--dm-card-alt) !important;
+  border-color: var(--dm-focus) !important;
+}
+
+body.a11y-dark-mode .compass-option-copy strong {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode .compass-option-copy span {
+  color: var(--dm-text-muted) !important;
+}
+
+
+/* Radio circle */
+
+body.a11y-dark-mode .compass-option label::before {
+  background: var(--dm-bg) !important;
+  border-color: var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode
+  .compass-option input:checked + label {
+  background: rgba(232, 205, 209, 0.09) !important;
+  border-color: var(--dm-focus) !important;
+  box-shadow: 0 0 0 4px rgba(232, 205, 209, 0.08) !important;
+}
+
+body.a11y-dark-mode
+  .compass-option input:checked + label::before {
+  background: var(--dm-bg) !important;
+  border: 7px solid var(--dm-focus) !important;
+}
+
+
+/* ---------- Messages ---------- */
+
+body.a11y-dark-mode .compass-message {
+  color: #ffb4b4 !important;
+}
+
+
+/* ---------- Loading / analysing ---------- */
+
+body.a11y-dark-mode .compass-analysis {
+  color: var(--dm-text-soft) !important;
+}
+
+body.a11y-dark-mode .analysis-loader span {
+  background: var(--dm-focus) !important;
+}
+
+
+/* ---------- Results ---------- */
+
+body.a11y-dark-mode .result-card,
+body.a11y-dark-mode .result-card-skills,
+body.a11y-dark-mode .result-card-style,
+body.a11y-dark-mode .result-card-growth {
+  background: var(--dm-card) !important;
+  border-color: var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode
+  :is(
+    .result-card-skills h3,
+    .result-card-style h3,
+    .result-card-growth h3
+  ) {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode
+  :is(
+    .result-card-skills .section-label,
+    .result-card-style .section-label,
+    .result-card-growth .section-label
+  ) {
+  color: var(--dm-focus) !important;
+}
+
+body.a11y-dark-mode .result-based-note {
+  color: var(--dm-text-muted) !important;
+  border-top-color: var(--dm-border-strong) !important;
+}
+
+
+/* ---------- Skill bars ---------- */
+
+body.a11y-dark-mode .skill-track {
+  background: var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode .skill-track span {
+  background: linear-gradient(
+    90deg,
+    var(--accent-rose),
+    var(--dm-focus)
+  ) !important;
+}
+
+
+/* ---------- Career match cards ---------- */
+
+body.a11y-dark-mode .match-card {
+  background: var(--dm-card-alt) !important;
+  border-color: var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode .match-card h3 {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode .match-card p {
+  color: var(--dm-text-soft) !important;
+}
+
+body.a11y-dark-mode .match-score {
+  background: var(--dm-surface) !important;
+  color: var(--dm-focus) !important;
+  border: 1px solid var(--dm-border-strong) !important;
+}
+
+
+/* ---------- 30-day plan ---------- */
+
+body.a11y-dark-mode .plan-card {
+  background: var(--dm-surface) !important;
+  border-color: var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode .plan-card h4 {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode .plan-card p {
+  color: var(--dm-text-soft) !important;
+}
+
+body.a11y-dark-mode .plan-number {
+  background: var(--dm-focus) !important;
+  color: var(--deep-aubergine) !important;
+}
+
+
+/* ---------- Disclaimer ---------- */
+
+body.a11y-dark-mode .compass-disclaimer {
+  background: rgba(232, 205, 209, 0.08) !important;
+  border-left-color: var(--dm-focus) !important;
+  color: var(--dm-text-soft) !important;
+}
+
+/* ============================================
+   CV MATCH — DARK MODE
+   ============================================ */
+
+body.a11y-dark-mode .cvx-section {
+  background: var(--dm-bg) !important;
+}
+
+body.a11y-dark-mode .cvx-header h2 {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode .cvx-header p {
+  color: var(--dm-text-soft) !important;
+}
+
+body.a11y-dark-mode .cvx-label {
+  color: var(--dm-focus) !important;
+}
+
+body.a11y-dark-mode .cvx-upload-box {
+  background: var(--dm-surface) !important;
+  border-color: var(--dm-focus) !important;
+}
+
+body.a11y-dark-mode .cvx-upload-title {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode .cvx-upload-subtitle {
+  color: var(--dm-text-muted) !important;
+}
+
+body.a11y-dark-mode .cvx-file-line,
+body.a11y-dark-mode .cvx-file-line span,
+body.a11y-dark-mode .cvx-privacy,
+body.a11y-dark-mode .cvx-privacy span {
+  color: var(--dm-text-soft) !important;
+}
+
+body.a11y-dark-mode .cvx-example {
+  color: var(--dm-focus) !important;
+}
+
+/* ============================================
+   COMPASS — SKILL PERCENTAGE DARK MODE
+   ============================================ */
+
+body.a11y-dark-mode .skill-copy > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--dm-surface) !important;
+  color: var(--dm-heading) !important;
+  border: 1px solid var(--dm-border-strong) !important;
+
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+/* ============================================
+   CV MATCH RESULTS — DARK MODE
+   ============================================ */
+
+/* Results section */
+body.a11y-dark-mode .cvx-results {
+  color: var(--dm-text-soft) !important;
+}
+
+
+/* ---------- Results heading ---------- */
+
+body.a11y-dark-mode .cvx-results-header h2 {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode .cvx-results-header p {
+  color: var(--dm-text-soft) !important;
+}
+
+body.a11y-dark-mode .cvx-results-header .cvx-label {
+  color: var(--dm-focus) !important;
+}
+
+
+/* ---------- Skills found ---------- */
+
+body.a11y-dark-mode .cvx-skills > strong {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode .cvx-skill {
+  background: var(--dm-card-alt) !important;
+  color: var(--dm-text-soft) !important;
+
+  border: 1px solid var(--dm-border-strong) !important;
+}
+
+
+/* ---------- Opportunity cards ---------- */
+
+body.a11y-dark-mode .cvx-match-card {
+  background: var(--dm-card) !important;
+
+  border: 1px solid var(--dm-border-strong) !important;
+
+  color: var(--dm-text-soft) !important;
+}
+
+
+/* Score column */
+
+body.a11y-dark-mode .cvx-score {
+  border-right-color: var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode .cvx-score strong {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode .cvx-score span {
+  color: var(--dm-text-muted) !important;
+}
+
+
+/* ---------- Role ---------- */
+
+body.a11y-dark-mode .cvx-role h3 {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode .cvx-company {
+  color: var(--dm-focus) !important;
+}
+
+body.a11y-dark-mode .cvx-role p {
+  color: var(--dm-text-soft) !important;
+}
+
+
+/* ---------- Skill groups ---------- */
+
+body.a11y-dark-mode .cvx-group > strong {
+  color: var(--dm-heading) !important;
+}
+
+
+/* Skills you already bring */
+
+body.a11y-dark-mode .cvx-tag-good {
+  background: rgba(212, 165, 172, 0.14) !important;
+
+  color: var(--accent-blush-light) !important;
+
+  border: 1px solid rgba(212, 165, 172, 0.25) !important;
+}
+
+
+/* Skills to strengthen */
+
+body.a11y-dark-mode .cvx-tag-grow {
+  background: var(--dm-surface) !important;
+
+  color: var(--dm-text-muted) !important;
+
+  border: 1px solid var(--dm-border-strong) !important;
+}
+
+
+/* ---------- Final CTA ---------- */
+
+body.a11y-dark-mode .cvx-final {
+  background: var(--dm-card) !important;
+
+  border: 1px solid var(--dm-border-strong) !important;
+}
+
+body.a11y-dark-mode .cvx-final-icon {
+  border-color: var(--dm-focus) !important;
+  color: var(--dm-focus) !important;
+}
+
+body.a11y-dark-mode .cvx-final-copy strong {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode .cvx-final-copy p {
+  color: var(--dm-text-soft) !important;
+}
+
+
+/* Final button */
+
+body.a11y-dark-mode .cvx-final-button {
+  background: var(--cta-primary) !important;
+  color: #ffffff !important;
+
+  border: 1px solid var(--cta-primary) !important;
+}
+
+body.a11y-dark-mode .cvx-final-button:hover {
+  background: var(--cta-primary-hover) !important;
+  color: #ffffff !important;
+
+  border-color: var(--cta-primary-hover) !important;
+}
+
+/* ============================================
+   HOME COMPASS — DARK MODE FIX
+   ============================================ */
+
+body.a11y-dark-mode section.home-compass-section.bg-gradient-bloom {
+  background-image: none !important;
+  background-color: #1c1622 !important;
+  background: #1c1622 !important;
+}
+
+/* texto esquerdo */
+body.a11y-dark-mode .home-compass-section .section-label {
+  color: #e8cdd1 !important;
+}
+
+body.a11y-dark-mode .home-compass-section #home-compass-heading {
+  color: #ffffff !important;
+}
+
+body.a11y-dark-mode .home-compass-section .section-desc {
+  color: #e9dde5 !important;
+}
+
+body.a11y-dark-mode .home-compass-section .feature-list li,
+body.a11y-dark-mode .home-compass-section .feature-list li span {
+  color: #e9dde5 !important;
+}
+
+/* checks */
+body.a11y-dark-mode .home-compass-section .feature-icon {
+  background: rgba(212, 165, 172, 0.14) !important;
+  color: #e8cdd1 !important;
+}
+
+/* card direito */
+body.a11y-dark-mode .home-compass-section .home-compass-preview {
+  background: #35273f !important;
+  border-color: rgba(255,255,255,.2) !important;
+}
+
+/* textos card */
+body.a11y-dark-mode .home-compass-preview h3,
+body.a11y-dark-mode .home-compass-preview strong,
+body.a11y-dark-mode .home-compass-preview span {
+  color: #ffffff !important;
+}
+
+/* barra cinza */
+body.a11y-dark-mode .home-compass-track {
+  background: rgba(255,255,255,.20) !important;
+}
+
+/* box Top career match */
+body.a11y-dark-mode .home-compass-match {
+  background: #261c2f !important;
+  border-color: rgba(255,255,255,.20) !important;
+}
+
+body.a11y-dark-mode .home-compass-match span {
+  color: #d6c7d2 !important;
+}
+
+body.a11y-dark-mode .home-compass-match strong {
+  color: #ffffff !important;
+}
+
+body.a11y-dark-mode .home-compass-match b {
+  color: #e8cdd1 !important;
+}
+
+/* ============================================
+   TESTIMONIAL CARDS — DARK MODE
+   ============================================ */
+
+body.a11y-dark-mode .testimonial-card {
+  background: var(--dm-card) !important;
+  border: 1px solid var(--dm-border-strong) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22) !important;
+}
+
+body.a11y-dark-mode .testimonial-card blockquote p {
+  color: var(--dm-text-soft) !important;
+}
+
+body.a11y-dark-mode .testimonial-card::before {
+  color: var(--dm-focus) !important;
+}
+
+body.a11y-dark-mode .testimonial-author-info .name {
+  color: var(--dm-heading) !important;
+}
+
+body.a11y-dark-mode .testimonial-author-info .role {
+  color: var(--dm-text-muted) !important;
+}
